@@ -28,7 +28,7 @@ The project licence is **AGPL-3.0-or-later**. The reasons are in `DECISIONS.md` 
 | Lichess API documentation | Reference only | AGPL-3.0 | Do not copy documentation text into the app |
 | Stockfish.js 19.0.2 (current candidate; `lite-single` build to be verified) | Chess engine | GPL-3.0 | Verify exact build and licence in Milestone 2; source offer, notices; separate component |
 | chessops | Rules, PGN, attacks | GPL-3.0-or-later | Source, licence, notices |
-| chessground | Board interaction | GPL-3.0-or-later | Source, licence, notices |
+| chessground (`@lichess-org/chessground`) | Board interaction | GPL-3.0-or-later | Source, licence, notices |
 | Better Auth | Authentication | MIT | Preserve copyright/licence notice |
 | Drizzle ORM / Kit | Database schema and migrations | Apache-2.0 | Preserve notices |
 | Next.js / React | Application framework | MIT | Preserve notices |
@@ -326,7 +326,7 @@ the vendored asset.
 - Use: rules, FEN/PGN, attacks, rays, game trees, variants.
 - Obligation: source and licence notices; AGPL-compatible.
 
-### 7.2 chessground
+### 7.2 chessground (`@lichess-org/chessground`)
 
 - Licence: GPL-3.0-or-later.
 - Use: board interaction mechanics.
@@ -357,8 +357,8 @@ included in `THIRD_PARTY_NOTICES.md`.
 | Drizzle ORM / Drizzle Kit | Apache-2.0 | Database |
 | Better Auth | MIT | Auth |
 | zod | MIT | Validation |
-| `idb` | MIT | IndexedDB wrapper |
-| `pino` | Apache-2.0 | Logging |
+| `idb` | ISC | IndexedDB wrapper |
+| `pino` | MIT | Logging |
 | Lucide | ISC | Icons |
 | Vitest | MIT | Tests |
 | Playwright | Apache-2.0 | E2E |

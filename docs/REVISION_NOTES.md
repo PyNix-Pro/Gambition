@@ -448,3 +448,13 @@ The decisions in sections 5 and 8.4 remain open. In addition, Milestone 2 must v
 pin the Stockfish.js 19.0.2 candidate before any engine version is treated as final. The
 half-credit hint policy is now decided; guest hint counts are the only client-reported
 input and are limited to the one-time claim.
+
+---
+
+## 10. Stage 1 licence and dependency corrections (2026-12-13)
+
+During Milestone 1 Stage 1 dependency verification against npm registry metadata:
+
+- Corrected `idb` licence in `DATA_SOURCES_AND_LICENSING.md` §8 from `MIT` to `ISC`.
+- Corrected `pino` licence in `DATA_SOURCES_AND_LICENSING.md` §8 from `Apache-2.0` to `MIT`.
+- Replaced deprecated `chessground@9.2.1` with `@lichess-org/chessground@10.5.0` (`GPL-3.0-or-later`) in `packages/ui/package.json` and updated `DATA_SOURCES_AND_LICENSING.md` §2 and §7.2.

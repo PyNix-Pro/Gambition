@@ -1,0 +1,33 @@
+{
+  "name": "gambition",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.33.4",
+  "engines": {
+    "node": ">=26.0.0",
+    "pnpm": ">=10.33.4"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @gambition/web dev",
+    "build": "pnpm --filter @gambition/web build",
+    "start": "pnpm --filter @gambition/web start",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "test:watch": "vitest",
+    "test:e2e": "pnpm --filter @gambition/web test:e2e",
+    "test:a11y": "pnpm --filter @gambition/web test:a11y"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.12",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.1",
+    "prettier": "3.10.2",
+    "typescript": "5.9.2",
+    "typescript-eslint": "8.75.0",
+    "vitest": "5.1.2"
+  }
+}
