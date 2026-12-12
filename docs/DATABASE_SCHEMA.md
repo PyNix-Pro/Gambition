@@ -794,3 +794,20 @@ v0.1 migration.
 
 When v0.2 starts, add these through new ADRs and migrations. Do not create empty tables in
 v0.1.
+
+---
+
+## 11. Post-v0.2 future schema concepts (v0.3+ — not created in v0.1 or v0.2)
+
+The following conceptual entities are recorded for long-term planning only. They are **not**
+final table definitions, must **not** be created in v0.1 or v0.2 migrations, and await
+dedicated ADRs and rating-system research before implementation:
+
+| Conceptual entity | Purpose |
+|---|---|
+| Live & Daily games (`live_games`, `daily_games`, `game_moves`) | Authoritative game state, server clock timestamps, move history, draws/resignations, reconnection recovery |
+| Challenges & matchmaking (`challenges`, `challenge_presets`, `matchmaking_queue`) | Rated/unrated filters, opponent rating preferences, custom time controls, expiration, automatic range expansion |
+| Independent ratings (`player_ratings`) | Separate Bullet, Blitz, Rapid, and Daily rating records (exact rating fields depend on unresolved algorithm research) |
+| Tournaments (`tournaments`, `tournament_entries`) | Future arena/tournament scheduling and pairings |
+| Personal board themes (`user_board_themes`) | Saved custom light/dark square colours and presentation-only board preferences |
+| Fair Play & governance (`fair_play_reports`, `fair_play_visibility_events`, `fair_play_cases`, `fair_play_appeals`, `rating_adjustments`) | Opponent reports, minimal disclosed rated-live-game visibility/focus metadata with strict retention, human review workflow, appeals, and rating corrections |

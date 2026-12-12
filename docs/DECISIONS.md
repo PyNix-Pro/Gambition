@@ -41,6 +41,7 @@ for revisiting it.
 | 023 | Pin the engine and dataset versions | Accepted |
 | 024 | Keep AGENTS.md at the root and eight project documents under `docs/` | Accepted (revised) |
 | 025 | Separate primary move grades from contextual tags; use win-chance retention | Accepted |
+| 026 | Defer Play, expanded customisation, and Fair Play to post-v0.2 | Proposed (post-v0.2) |
 
 ---
 
@@ -755,3 +756,35 @@ v0.1 needs); use Lichess's formula and call it the same thing (inaccurate and un
 claims from SEE alone. Templates and tests need to handle grade and tags independently.
 
 **Revisit.** When a draw-aware expected-score model and a validated accuracy metric exist.
+
+---
+
+## ADR-026 — Defer Play, expanded customisation, and Fair Play to post-v0.2
+
+**Status:** Proposed (post-v0.2 horizon; does not alter v0.1)
+
+**Context.** Gambition's long-term vision includes a full Play section (live/daily human
+games, Stockfish bots, pass-and-play, challenges, tournaments), expanded presentation
+customisation (custom square colours, personal saved themes), and a privacy-conscious Fair
+Play system. However, the immediate priority is shipping the v0.1 learning platform
+(Milestones 1–7) and v0.2 study/import features without scope creep or premature
+infrastructure commitments.
+
+**Decision.** Place Play, expanded customisation, and Fair Play in the post-v0.2 horizon
+(v0.3+):
+
+- **v0.1 preserved:** No multiplayer code, matchmaking, visibility/focus telemetry, or
+  custom colour pickers are built in v0.1.
+- **Unresolved rating system:** Independent Bullet, Blitz, Rapid, and Daily rating
+  categories will be researched (e.g., Glicko-2 vs. Elo) before implementation rather than
+  committing prematurely to an arbitrary formula.
+- **Privacy & integrity boundaries:** Fair Play rejects keylogging, covert screen
+  recording, unannounced camera monitoring, other-tab inspection, and process scanning.
+  Disclosed visibility/focus events during rated live human games are weak contextual
+  signals only; automated risk scores never replace human review and appeals.
+
+**Consequences.** v0.1 Milestones 1–7 stay focused and unblocked while preserving clear
+architectural and privacy guardrails for future multiplayer work.
+
+**Revisit.** After v0.1 and v0.2 gates pass, with dedicated technical ADRs for real-time
+transport, rating math, and Fair Play governance.

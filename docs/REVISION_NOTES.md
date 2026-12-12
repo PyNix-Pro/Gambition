@@ -458,3 +458,26 @@ During Milestone 1 Stage 1 dependency verification against npm registry metadata
 - Corrected `idb` licence in `DATA_SOURCES_AND_LICENSING.md` §8 from `MIT` to `ISC`.
 - Corrected `pino` licence in `DATA_SOURCES_AND_LICENSING.md` §8 from `Apache-2.0` to `MIT`.
 - Replaced deprecated `chessground@9.2.1` with `@lichess-org/chessground@10.5.0` (`GPL-3.0-or-later`) in `packages/ui/package.json` and updated `DATA_SOURCES_AND_LICENSING.md` §2 and §7.2.
+
+---
+
+## 11. Post-v0.2 future Play, customisation & Fair Play specification (2026-12-13)
+
+Documentation-only expansion placing Play, expanded board/piece customisation, and Fair Play
+in the post-v0.2 future horizon without modifying v0.1 scope, milestones, or code:
+
+- `PRODUCT_SPEC.md` (§2.3, §2.4, §16): Documented proposed v0.3+ Play modes (Bullet, Blitz,
+  Rapid, Daily, custom time controls), ways to play (matchmaking, challenges, Stockfish bot,
+  pass-and-play, tournaments), matchmaking/challenge filters, unresolved rating-system
+  research for independent categories, presentation-only customisation, and privacy-conscious
+  Fair Play rules (multi-signal detection, disclosed minimal visibility/focus telemetry for
+  rated live human games, strict privacy prohibitions, human review, and appeals).
+- `ROADMAP.md` (§12.1): Placed expanded customisation, Play, and Fair Play in the post-v0.2
+  horizon with no delivery dates and no premature paid-service commitments.
+- `ARCHITECTURE.md` (§19): Added future authoritative Play, presentation-only customisation,
+  and Fair Play privacy/technical boundaries.
+- `DATABASE_SCHEMA.md` (§11): Added conceptual post-v0.2 schema entities (not created in
+  v0.1 or v0.2).
+- `DESIGN_SYSTEM.md` (§15): Preserved v0.1's five presets and three piece sets while
+  documenting presentation-only and accessibility invariants for future customisation.
+- `DECISIONS.md` (ADR-026): Added proposed post-v0.2 deferral and privacy/rating guardrails.

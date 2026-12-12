@@ -986,3 +986,43 @@ The rationale for each major choice is in `DECISIONS.md`. The most consequential
 AGPL-3.0, the modular monolith, client-side Stockfish, deterministic fact-based
 explanations, local-first data with an account claim, a bundled baseline opening graph,
 PostgreSQL puzzles, no live opening explorer in v0.1, and no worker or deployment in v0.1.
+
+---
+
+## 19. Post-v0.2 future architecture concepts (unscheduled)
+
+> **Status:** Future proposal (post-v0.2). No multiplayer, real-time transport, or Fair
+> Play telemetry is implemented in v0.1 or v0.2.
+
+### 19.1 Authoritative Play & Matchmaking
+
+- **Authoritative server state:** Legal move validation (via `packages/chess`), server-
+  controlled chess clocks, protection against forged/reordered moves, replay/request
+  manipulation prevention, and persistent game state with reconnection recovery.
+- **Unresolved technical decisions:** Real-time transport (e.g., WebSocket vs. SSE +
+  mutations), matchmaking queue topology, Daily deadline notification delivery, and the
+  independent rating algorithm for Bullet, Blitz, Rapid, and Daily (to be researched
+  before implementation).
+
+### 19.2 Presentation-only customisation boundary
+
+- Expanded board themes, custom light/dark square colours, personal saved themes, and
+  additional piece sets remain strictly client/profile presentation preferences. They never
+  mutate game state or affect the opponent's board rendering.
+
+### 19.3 Fair Play & privacy boundaries
+
+- **Multi-signal analysis:** Server-side evaluation of long-term cross-game patterns,
+  timing, rating progression, and account-abuse signals. Detection thresholds, signal
+  weights, and sensitive heuristics remain private and are never shipped to client bundles.
+- **Visibility/focus telemetry:** Future rated live human games may record minimal,
+  disclosed `visibilitychange` / focus-loss timestamps. Browser Visibility APIs only report
+  whether Gambition's own document is visible or hidden; they cannot inspect other tabs or
+  OS processes. Such events are weak contextual signals only and never trigger automatic
+  bans or penalties.
+- **Prohibited practices:** No keylogging, covert screen recording, unannounced camera
+  monitoring, secret other-tab inspection, or unauthorised process scanning. Any future
+  intensive tournament proctoring requires a separate opt-in system with explicit notice,
+  consent, security, and privacy controls.
+- **Separation of scoring and enforcement:** Automated risk scoring is distinct from a
+  final finding of misconduct; uncertain cases require human review and an appeals path.

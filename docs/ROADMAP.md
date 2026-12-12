@@ -519,6 +519,29 @@ Each v0.2 item needs its own spec, licence review, and ADR.
 
 ---
 
+## 12.1 Post-v0.2 future horizon (v0.3+, unscheduled)
+
+The following major product areas are planned for after v0.2. They carry **no delivery
+dates**, must not delay v0.1 Milestones 1–7, and do not select paid hosting or services
+prematurely:
+
+1. **Expanded Board & Piece Customisation** (v0.3+): Custom light/dark square colours,
+   personal saved themes, and additional licensed piece sets and board themes (presentation-
+   only; v0.1 remains fixed at 5 presets and 3 piece sets).
+2. **Play Experience** (v0.3+): Local pass-and-play, Stockfish bot play at selectable
+   difficulty levels, online human matchmaking, direct/private/custom challenges,
+   independent Bullet/Blitz/Rapid/Daily rating categories (rating algorithm to be
+   researched before implementation), authoritative clocks/moves, and future
+   tournaments/arenas.
+3. **Fair Play & Anti-Cheat System** (v0.3+): Multi-signal detection, disclosed minimal
+   visibility/focus telemetry during rated live human games, mode-specific assistance rules,
+   human review, appeals, proportionate enforcement, and rating corrections.
+
+Each post-v0.2 area requires its own specification, privacy/licence review, and ADRs before
+implementation begins.
+
+---
+
 ## 13. Cut lines
 
 If the schedule slips, cut breadth, not explanation quality:

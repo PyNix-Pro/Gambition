@@ -615,3 +615,21 @@ Before a milestone gate:
 - [ ] Every chart has a text alternative.
 - [ ] Licence and source links are visible.
 - [ ] Screenshots are captured for desktop, tablet, and mobile in both themes.
+
+---
+
+## 15. Post-v0.2 future customisation & Play surfaces (unscheduled)
+
+- **v0.1 scope preserved:** v0.1 ships exactly five fixed board presets and three licensed
+  piece sets. No custom square-colour picker, saved custom themes, or Play navigation items
+  appear in v0.1.
+- **Future board & piece customisation (v0.3+):** When expanded customisation ships, users
+  may configure custom light/dark square colours, personal saved themes, and additional
+  licensed piece sets alongside existing coordinate, orientation, legal-move, last-move,
+  check, arrow/circle, sound, animation, and reduced-motion preferences.
+- **Presentation-only & accessibility invariants:** Custom board themes are strictly
+  presentation-only (they never alter game state or an opponent's board) and must preserve
+  piece, coordinate, check, and focus-ring contrast against WCAG 2.2 AA.
+- **Play surfaces (v0.3+):** Future Play UI (matchmaking, challenges, clocks, Daily games,
+  tournaments) will follow the same editorial plate, hairline rule, and non-gamified voice
+  established in sections 1–13.

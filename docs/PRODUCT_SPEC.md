@@ -103,7 +103,15 @@ user-generated lessons.
 Game imports, game library and sync, repertoire builder, FSRS review, public/unlisted
 repertoire links, OAuth providers (including a user-authorised Lichess opening explorer),
 passkeys/2FA, admin content tools, optional cloud analysis queue, opening drill mode,
-puzzle rush, additional piece sets, arbitrary board colours, and saved custom board themes.
+puzzle rush, and an original Gambition piece set.
+
+### 2.4 Post-v0.2 Future Horizon (v0.3+ proposals, unscheduled)
+
+Expanded **Play** (live & daily multiplayer, Stockfish bot play, pass-and-play, challenges,
+tournaments), **Expanded Board & Piece Customisation** (custom square colours, personal saved
+themes, additional licensed piece sets), and **Fair Play & Anti-Cheat** systems are planned
+for post-v0.2 development (see §16). They do not alter v0.1 Milestones 1–7 or v0.2 scope,
+carry no delivery dates, and must not appear in v0.1 navigation.
 
 ---
 
@@ -831,3 +839,90 @@ A feature is done when:
 7. It is documented in the relevant project document.
 8. It does not introduce a v0.2 dependency.
 9. It has been reviewed against the milestone acceptance criteria.
+
+---
+
+## 16. Post-v0.2 Future Play, Customisation & Fair Play Vision (Unscheduled)
+
+> **Status:** Future product proposal (post-v0.2). None of the capabilities below are part
+> of v0.1 (Milestones 1–7) or v0.2. No delivery dates are promised, no paid hosting or
+> external services are selected, and no navigation or code stubs may appear in v0.1.
+
+### 16.1 Future Play Experience
+
+- **Game modes:** Bullet, Blitz, Rapid, Daily correspondence chess, and Custom time controls.
+- **Ways to play:**
+  - Online matchmaking against human opponents.
+  - Direct challenges to friends, private invitation links, and custom challenges.
+  - Play against Stockfish at selectable difficulty levels.
+  - Local two-player pass-and-play.
+  - Future tournaments and arenas.
+- **Matchmaking and challenge settings:**
+  - Rated and unrated games; colour preference (Random, White, or Black).
+  - Opponent rating filters: minimum/maximum opponent rating, rating difference preferences,
+    custom rating ranges, and automatic matchmaking range expansion. Rating ranges filter
+    opponent preference only and never allow players to assign their own rating.
+  - Preset and custom time controls, challenge expiration/cancellation, and saved challenge
+    presets.
+- **Independent ratings (unresolved):** Independent rating categories for Bullet, Blitz,
+  Rapid, and Daily. The exact rating algorithm (e.g., Glicko-2 vs. Elo) is an **unresolved
+  technical decision** to be researched before implementation; no formula is prematurely
+  locked.
+- **Online game capabilities:** Authoritative server-side move validation, real-time game
+  communication, server-controlled chess clocks, resignation and draw offers, rematches,
+  reconnection and interrupted-game recovery, persistent game history, matchmaking fairness,
+  and Daily game deadlines and notifications.
+
+### 16.2 Future Board & Piece Customisation
+
+- **v0.1 baseline preserved:** v0.1 ships exactly five fixed board presets and three licensed
+  piece sets.
+- **v0.3+ expansion:** Additional board themes, additional licensed piece sets, custom light
+  and dark square colours, and personal saved themes, alongside coordinates, orientation/flip,
+  legal move indicators, last-move/check highlights, user arrows/circles, sound, animation,
+  and reduced-motion preferences.
+- **Presentation-only invariant:** Board and piece preferences are strictly client/profile
+  presentation settings. They must never alter game state or the opponent's board appearance.
+
+### 16.3 Future Fair Play & Anti-Cheat System
+
+- **Gameplay integrity:** Server-side legal move and chess clock validation, protection
+  against forged or reordered moves, reliable game-state persistence, and prevention of
+  replay and request manipulation.
+- **Multi-signal cheating detection:** Evaluates long-term patterns across multiple signals,
+  including unusually strong engine-like move choices across games, statistical move-quality
+  patterns in game context, move-timing and thinking-time patterns, sudden and sustained
+  performance changes, suspicious rating progression, engine-assisted play, human
+  assistance and account sharing, bot behaviour, sandbagging, rating manipulation, collusion,
+  and multi-account abuse.
+  - **Safeguards:** Accuracy percentage is never standalone proof. No player is
+    automatically punished for one suspicious move or one unusual game. Detection
+    thresholds, signal weights, and sensitive implementation details remain private. Automated
+    risk scoring is strictly separated from a final finding of misconduct, with human review,
+    appeals, and accounting for false positives and unusual legitimate styles.
+- **Tab and focus monitoring:**
+  - During future **rated live human games** only, Gambition may record limited browser
+    `visibilitychange` and focus-loss events.
+  - Monitoring must be clearly disclosed in the Fair Play policy and privacy notice, and
+    record only the minimum necessary event metadata.
+  - Focus loss or hidden-tab events are treated strictly as a **weak contextual signal**,
+    never proof of cheating and never the sole basis for a ban or penalty. Evaluation must
+    account for mobile app switching, browser minimisation, OS interruptions, and
+    accessibility needs.
+  - **Technical limits:** Browser Visibility APIs can only report whether Gambition's own
+    document is visible or hidden; they cannot inspect other tabs or running OS processes.
+- **Strict privacy restrictions:** Gambition will **not** implement keylogging, covert screen
+  recording, unannounced camera monitoring, secret collection of other-tab content, or
+  unauthorised process scanning. Any future intensive tournament proctoring would be a
+  separate opt-in system with explicit notice, consent, security, and privacy controls.
+- **Fair Play governance & mode-specific rules:**
+  - **Rated live human games:** No engines, opening databases, tablebases, or outside human
+    assistance.
+  - **Daily correspondence chess:** Separate rules (to be finalised before launch) defining
+    explicitly whether/when opening books or non-engine reference materials are permitted,
+    while prohibiting engine move generation.
+  - **Learning, completed-game review, and Studio/Analysis:** Engines, opening references,
+    and study tools are permitted and central to the experience.
+  - **Workflow:** Opponent reporting, investigation workflows, human review of uncertain
+    cases, appeals, proportionate enforcement, rating corrections where appropriate, and
+    strict data retention and access controls.
