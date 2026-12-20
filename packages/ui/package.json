@@ -8,6 +8,7 @@
       "types": "./src/index.ts",
       "default": "./src/index.ts"
     },
+    "./tokens.css": "./src/tokens.css",
     "./chess": {
       "types": "./src/chess/index.ts",
       "default": "./src/chess/index.ts"

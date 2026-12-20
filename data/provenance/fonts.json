@@ -1,0 +1,107 @@
+{
+  "retrievedAt": "2026-12-20T08:27:00Z",
+  "verifiedBy": "Stage 2 implementation (curl + sha256sum)",
+  "licence": "OFL-1.1",
+  "fonts": [
+    {
+      "family": "Fraunces",
+      "style": "variable (opsz, wght) normal",
+      "subset": "latin",
+      "file": "apps/web/public/fonts/fraunces-latin-normal.woff2",
+      "source": "https://cdn.jsdelivr.net/fontsource/fonts/fraunces:vf@latest/latin-opsz-normal.woff2",
+      "upstream": "https://github.com/undercasetype/Fraunces",
+      "licenceFile": "apps/web/public/fonts/Fraunces-OFL.txt",
+      "licence": "OFL-1.1",
+      "sha256": "460720442a1e802a99354e83b86bb39c1aef13bf3ccf421affa5cfcd34a302ae"
+    },
+    {
+      "family": "Fraunces",
+      "style": "variable (opsz, wght) italic",
+      "subset": "latin",
+      "file": "apps/web/public/fonts/fraunces-latin-italic.woff2",
+      "source": "https://cdn.jsdelivr.net/fontsource/fonts/fraunces:vf@latest/latin-opsz-italic.woff2",
+      "upstream": "https://github.com/undercasetype/Fraunces",
+      "licenceFile": "apps/web/public/fonts/Fraunces-OFL.txt",
+      "licence": "OFL-1.1",
+      "sha256": "2d75f2caa90535e3cd91f589a12badcb9d237f28296b1c8464bbca0e2f53aae3"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "style": "400 normal",
+      "subset": "latin",
+      "file": "apps/web/public/fonts/ibm-plex-sans-latin-400-normal.woff2",
+      "source": "https://cdn.jsdelivr.net/fontsource/fonts/ibm-plex-sans@latest/latin-400-normal.woff2",
+      "upstream": "https://github.com/IBM/plex",
+      "licenceFile": "apps/web/public/fonts/IBM-Plex-OFL.txt",
+      "licence": "OFL-1.1",
+      "sha256": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "style": "400 italic",
+      "subset": "latin",
+      "file": "apps/web/public/fonts/ibm-plex-sans-latin-400-italic.woff2",
+      "source": "https://cdn.jsdelivr.net/fontsource/fonts/ibm-plex-sans@latest/latin-400-italic.woff2",
+      "upstream": "https://github.com/IBM/plex",
+      "licenceFile": "apps/web/public/fonts/IBM-Plex-OFL.txt",
+      "licence": "OFL-1.1",
+      "sha256": "6de912e531b6c98084f1b2d5e5a91bad77be4e68bc4e396e43c46fc435e5f3d9"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "style": "500 normal",
+      "subset": "latin",
+      "file": "apps/web/public/fonts/ibm-plex-sans-latin-500-normal.woff2",
+      "source": "https://cdn.jsdelivr.net/fontsource/fonts/ibm-plex-sans@latest/latin-500-normal.woff2",
+      "upstream": "https://github.com/IBM/plex",
+      "licenceFile": "apps/web/public/fonts/IBM-Plex-OFL.txt",
+      "licence": "OFL-1.1",
+      "sha256": "0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "style": "600 normal",
+      "subset": "latin",
+      "file": "apps/web/public/fonts/ibm-plex-sans-latin-600-normal.woff2",
+      "source": "https://cdn.jsdelivr.net/fontsource/fonts/ibm-plex-sans@latest/latin-600-normal.woff2",
+      "upstream": "https://github.com/IBM/plex",
+      "licenceFile": "apps/web/public/fonts/IBM-Plex-OFL.txt",
+      "licence": "OFL-1.1",
+      "sha256": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "style": "400 normal",
+      "subset": "latin",
+      "file": "apps/web/public/fonts/ibm-plex-mono-latin-400-normal.woff2",
+      "source": "https://cdn.jsdelivr.net/fontsource/fonts/ibm-plex-mono@latest/latin-400-normal.woff2",
+      "upstream": "https://github.com/IBM/plex",
+      "licenceFile": "apps/web/public/fonts/IBM-Plex-OFL.txt",
+      "licence": "OFL-1.1",
+      "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "style": "500 normal",
+      "subset": "latin",
+      "file": "apps/web/public/fonts/ibm-plex-mono-latin-500-normal.woff2",
+      "source": "https://cdn.jsdelivr.net/fontsource/fonts/ibm-plex-mono@latest/latin-500-normal.woff2",
+      "upstream": "https://github.com/IBM/plex",
+      "licenceFile": "apps/web/public/fonts/IBM-Plex-OFL.txt",
+      "licence": "OFL-1.1",
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    }
+  ],
+  "licenceFiles": [
+    {
+      "file": "apps/web/public/fonts/Fraunces-OFL.txt",
+      "source": "https://raw.githubusercontent.com/undercasetype/Fraunces/master/OFL.txt",
+      "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b"
+    },
+    {
+      "file": "apps/web/public/fonts/IBM-Plex-OFL.txt",
+      "source": "https://raw.githubusercontent.com/IBM/plex/master/LICENSE.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    }
+  ]
+}

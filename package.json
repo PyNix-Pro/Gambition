@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "pnpm --filter @gambition/web dev",
     "build": "pnpm --filter @gambition/web build",
+    "build:tokens": "node scripts/build-tokens.ts",
     "start": "pnpm --filter @gambition/web start",
     "lint": "eslint .",
     "format": "prettier --write .",
