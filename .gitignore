@@ -21,3 +21,6 @@ test-results/
 # OS & editor
 .DS_Store
 Thumbs.db
+
+# Generated Next.js declarations
+**/next-env.d.ts
